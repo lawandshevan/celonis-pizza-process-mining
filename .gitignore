@@ -1,0 +1,8 @@
+# Übungsdaten und Kursunterlagen nicht veröffentlichen
+*.xlsx
+*.xls
+*.bpmn
+*.pdf
+*.eml
+__pycache__/
+.venv/

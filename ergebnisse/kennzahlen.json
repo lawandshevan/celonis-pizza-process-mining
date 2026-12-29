@@ -1,0 +1,32 @@
+{
+  "bestellungen": 1826,
+  "ereignisse": 15809,
+  "varianten": 207,
+  "durchlaufzeit_min_mittel": 41.0,
+  "durchlaufzeit_min_median": 43.0,
+  "zufriedenheit_mittel": 2.33,
+  "durchlaufzeit_min_je_kanal": {
+    "telefon": 48.2,
+    "website": 50.9,
+    "theke": 12.1
+  },
+  "lieferungen": 1396,
+  "mehrfach_gebacken": {
+    "lieferungen": 408,
+    "anteil_prozent": 29.2,
+    "bis_ankunft_min": 41.6,
+    "bis_ankunft_min_sonst": 25.7,
+    "zufriedenheit": 1.49,
+    "zufriedenheit_sonst": 2.12
+  },
+  "rueckruf_telefon": {
+    "telefonbestellungen": 1117,
+    "mit_rueckruf": 258,
+    "zufriedenheit_mit": 1.09,
+    "zufriedenheit_ohne_rueckruf_und_einmal_gebacken": 2.47
+  },
+  "schritte_min_mittel": {
+    "backen_bis_fertig": 7.4,
+    "ankunft_bis_zahlung": 19.9
+  }
+}

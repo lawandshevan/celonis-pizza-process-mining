@@ -1,0 +1,26 @@
+von,nach,anzahl,minuten_mittel
+Start preparing pizza,Start baking pizza,1850,3.8
+Start baking pizza,Baking pizza ready,1715,7.4
+Pizza arrives at customer,Payment customer,1252,19.9
+Departure pizza,Pizza arrives at customer,1203,4.7
+Baking pizza ready,Plan route,1152,2.9
+Plan route,Departure pizza,1147,2.7
+Order by phone,Start preparing pizza,943,1.7
+Call Customer,Start preparing pizza,372,3.3
+Order at the counter (shop),Start preparing pizza,339,1.6
+Baking pizza ready,Payment customer,293,0.6
+Baking pizza ready,Start preparing pizza,274,4.6
+Start baking pizza,Start preparing pizza,248,2.7
+Start preparing pizza,Call Customer,235,4.4
+Start preparing pizza,Baking pizza ready,209,5.7
+Baking pizza ready,Departure pizza,179,2.9
+Start order website,Call Customer,163,10.7
+Plan route,Pizza arrives at customer,159,4.5
+Start order website,Start preparing pizza,150,14.3
+Order by phone,Start baking pizza,133,3.1
+Departure pizza,Plan route,113,0.0
+Start baking pizza,Plan route,109,5.2
+Baking pizza ready,Start baking pizza,108,1.7
+Start preparing pizza,Order by phone,105,0.0
+Payment customer,Baking pizza ready,84,0.0
+Start baking pizza,Payment customer,82,5.7
